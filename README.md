@@ -1,3 +1,6 @@
+![Парсер организаций 2ГИС и Яндекс Карт — Батаномика](Batanomika-GitHub-cover.jpg)
+
+
 # Парсер организаций 2ГИС и Яндекс Карт — Батаномика
 
 [![Скачать EXE](https://img.shields.io/badge/Скачать-EXE-2ea44f?style=for-the-badge)](https://github.com/foxingus-code/2GIS-Yandex-Maps-Parser-Batanomika/releases/latest)
